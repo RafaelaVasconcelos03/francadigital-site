@@ -1,0 +1,44 @@
+body{
+    /* background-color: rgb(156, 48, 54); */
+    background-image: url("https://i.pinimg.com/originals/3e/da/09/3eda09f81df8706e6588df9f9b578a66.gif");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: "Lobster Two", sans-serif;
+
+}
+
+
+p{
+    color:rgb(233, 186, 186);
+    font-size:50px;
+}
+
+
+img{
+    width: 400px;
+    height: 600px;
+}
+
+#Geto_Gojo{
+    width: 500px;
+    height: 300px;
+}
+
+.caixa{
+    background: rgb(143, 60, 60);
+    width: 300px;
+    border: 2px solid rgb(179, 34, 34);
+}
+
+.sem{
+    padding: 0;
+}
+
+.com_pagging {
+    padding: 15px;
+}
+
+.com_margin {
+    margin: 60px;
+}
