@@ -5,7 +5,7 @@ body{
     background-attachment: fixed;
     background-size: cover;
     font-family: "Lobster Two", sans-serif;
-
+    margin: 0;
 }
 
 
@@ -31,14 +31,42 @@ img{
     border: 2px solid rgb(179, 34, 34);
 }
 
-.sem{
-    padding: 0;
+.site-header {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 32PX;
+    background: white;
+    display: flex;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
 }
 
-.com_pagging {
-    padding: 15px;
+.logo img {
+    width: 96px;
+    height: auto;
 }
 
-.com_margin {
-    margin: 60px;
+.informacoes .aluno {
+    font-size: 14px;
+    color:rgb(255, 255, 255);
+    margin-bottom: 4px;
+}
+
+.informacoes .Jujutsu-Kaisen {
+    font-size: 18px;
+    margin: 0;
+    color:black;
+}
+
+.site-nav a{
+    color: blue;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.site-nav a:hover {
+    text-align: underline;
 }
